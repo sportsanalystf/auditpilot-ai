@@ -1,0 +1,17 @@
+# AuditPilot AI backend. Python 3.9+ (3.11+ recommended).
+fastapi>=0.110
+uvicorn[standard]>=0.29
+anthropic>=0.40
+pydantic>=2.6
+python-dotenv>=1.0
+python-multipart>=0.0.9
+httpx>=0.27
+numpy>=1.26
+pandas>=2.1
+openpyxl>=3.1
+python-docx>=1.1
+pymupdf>=1.24
+scikit-learn>=1.3
+faiss-cpu>=1.8
+pytest>=8.0
+eval_type_backport>=0.2; python_version < "3.10"   # lets pydantic read "str | None" type hints on Python 3.9

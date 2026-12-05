@@ -1,0 +1,56 @@
+[
+  {
+    "doc_id": "POL-FER",
+    "title": "Faculty Expense Reimbursement Policy",
+    "version": "3.0",
+    "effective": "2024-07-01",
+    "type": "reimbursement",
+    "file": "Faculty_Expense_Reimbursement_Policy_v3.0.pdf",
+    "owner": "Office of the Controller"
+  },
+  {
+    "doc_id": "POL-TRV",
+    "title": "Travel and Accommodation Policy",
+    "version": "2.1",
+    "effective": "2025-07-01",
+    "type": "travel",
+    "file": "Travel_and_Accommodation_Policy_v2.1.pdf",
+    "owner": "University Travel Office"
+  },
+  {
+    "doc_id": "POL-TRV",
+    "title": "Travel and Accommodation Policy",
+    "version": "3.0",
+    "effective": "2026-09-01",
+    "type": "travel",
+    "file": "Travel_and_Accommodation_Policy_v3.0.pdf",
+    "owner": "University Travel Office"
+  },
+  {
+    "doc_id": "POL-BUD",
+    "title": "Departmental Budget Guidelines",
+    "version": "1.4",
+    "effective": "2025-07-01",
+    "type": "budget",
+    "file": "Departmental_Budget_Guidelines_v1.4.pdf",
+    "owner": "Office of Budget and Planning"
+  },
+  {
+    "doc_id": "POL-APR",
+    "title": "Approval and Authorization Policy",
+    "version": "2.0",
+    "effective": "2025-01-01",
+    "type": "approval",
+    "file": "Approval_and_Authorization_Policy_v2.0.pdf",
+    "owner": "Office of the Controller"
+  },
+  {
+    "doc_id": "POL-DOC",
+    "title": "Documentation and Receipt Requirements",
+    "version": "1.2",
+    "effective": "2024-07-01",
+    "type": "documentation",
+    "file": "Documentation_and_Receipt_Requirements_v1.2.pdf",
+    "owner": "Office of the Controller"
+  }
+]

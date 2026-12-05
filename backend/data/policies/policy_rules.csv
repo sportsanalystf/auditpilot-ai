@@ -1,0 +1,16 @@
+rule_id,policy_id,version,rule_key,value,unit,applies_to,effective_from,effective_to,section,page,description
+R-01,POL-FER,3.0,lodging_nightly_cap,225,USD/night,Lodging,2024-07-01,,3.1,2,Lodging up to $225 per night including taxes and fees.
+R-02,POL-TRV,2.1,lodging_nightly_cap,250,USD/night,Lodging,2025-07-01,2026-08-31,2.1,1,Lodging up to $250 per night including taxes and fees.
+R-03,POL-TRV,3.0,lodging_nightly_cap,300,USD/night,Lodging,2026-09-01,,2.1,1,Lodging up to $300 per night including taxes and fees.
+R-04,POL-FER,3.0,meal_daily_per_diem,75,USD/day,Meals,2024-07-01,,3.2,2,Meals up to $75 per day.
+R-05,POL-APR,2.0,additional_approval_threshold,2500,USD,,2025-01-01,,3,1,"Expenses of $2,500 or more need Dean approval."
+R-06,POL-APR,2.0,self_approval_prohibited,1,flag,,2025-01-01,,4,1,No one may approve their own expense; Chairs' expenses go to the Dean.
+R-07,POL-APR,2.0,approved_amount_cap,1,flag,,2025-01-01,,6,2,Reimbursed amount may not exceed the approved amount.
+R-08,POL-DOC,1.2,receipt_required_min,25,USD,,2024-07-01,,2,1,Receipt required for expenses of $25 or more.
+R-09,POL-DOC,1.2,submission_deadline_days,60,days,,2024-07-01,,3,1,Submit within 60 days of the expense.
+R-10,POL-DOC,1.2,amount_match_tolerance,0,USD,,2024-07-01,,4,2,Claimed amount must match the receipt exactly.
+R-11,POL-BUD,1.4,individual_stipend_default,5000,USD/year,,2025-07-01,,2,1,"Annual faculty stipend of $5,000 unless the budget schedule says otherwise."
+R-12,POL-BUD,1.4,reallocation_approval_threshold,250,USD,,2025-07-01,,4,2,Reallocations over $250 need Chair and Finance approval.
+R-13,POL-FER,3.0,permitted_categories,0,list,Conference Registration;Airfare;Lodging;Ground Transport;Meals;Research Equipment;Software;Books & Materials;Professional Development,2024-07-01,,2.1,1,Permitted expense categories.
+R-14,POL-FER,3.0,non_reimbursable_keywords,0,list,spa;personal care;alcohol;minibar;in-room entertainment;fine,2024-07-01,,4,3,Personal expenses that are never reimbursable.
+R-15,POL-FER,3.0,split_claim_window_days,14,days,,2024-07-01,,5,3,Splitting purchases to avoid an approval threshold is prohibited.

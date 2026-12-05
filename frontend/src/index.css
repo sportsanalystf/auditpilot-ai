@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+@layer base { .font-mono { white-space: nowrap; } }
+body { @apply bg-canvas text-ink antialiased; font-feature-settings: "cv11", "ss01"; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+.mono { @apply font-mono text-[12px]; }
+::selection { background: #DCE6FE; }
+.scroll-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #D5DAE3; border-radius: 4px; }
+.recharts-cartesian-axis-tick text { fill: #5B6782; font-size: 11px; }
+.recharts-legend-item-text { color: #33415C !important; font-size: 12px; }

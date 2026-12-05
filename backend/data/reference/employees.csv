@@ -1,0 +1,16 @@
+employee_id,employee_name,role,department
+E-101,Dr. Alicia Moreno,Associate Professor,Computer Science
+E-102,Dr. Kenji Watanabe,Professor,Computer Science
+E-103,Dr. Priya Raman,Assistant Professor,Computer Science
+E-104,Dr. Samuel Okafor,Lecturer,Computer Science
+E-105,Dr. Lena Fischer,Research Scientist,Computer Science
+E-106,Rahul Mehta,Postdoctoral Researcher,Computer Science
+E-107,Prof. Daniel Kim,Professor and Department Chair,Computer Science
+E-201,Dr. Marcus Bell,Associate Professor,Engineering
+E-202,Dr. Sofia Lindqvist,Professor,Engineering
+E-203,Dr. Tomas Herrera,Assistant Professor,Engineering
+E-301,Dr. Grace Adeyemi,Associate Professor,Business School
+E-302,Dr. Ethan Novak,Lecturer,Business School
+E-401,Dr. Mei Chen,Research Program Director,Research and Academic Affairs
+E-402,Dr. Jonah Whitfield,Senior Research Fellow,Research and Academic Affairs
+E-501,Carla Jimenez,Finance Coordinator,Administration

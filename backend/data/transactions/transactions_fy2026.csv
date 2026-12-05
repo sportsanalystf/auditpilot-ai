@@ -1,0 +1,115 @@
+transaction_id,employee_id,employee_name,department,transaction_date,submission_date,expense_category,merchant,description,amount,currency,budget_id,approval_status,receipt_id,payment_status,nights,invoice_number
+T-1001,E-101,Dr. Alicia Moreno,Computer Science,2025-08-12,2025-08-20,Conference Registration,IEEE Conference Services,IEEE ICDM 2025 conference registration,1200.0,USD,B-CS-CONF,Approved,RCPT-1001,Reimbursed,,IEEE-55120
+T-1002,E-101,Dr. Alicia Moreno,Computer Science,2025-09-03,2025-09-10,Airfare,Delta Air Lines,Round-trip airfare BOS-IAD for ICDM 2025,1450.0,USD,B-CS-TRV,Approved,RCPT-1002,Reimbursed,,DL-7781203
+T-1003,E-102,Dr. Kenji Watanabe,Computer Science,2025-09-15,2025-09-22,Conference Registration,ACM Registration Services,KDD 2025 workshop registration,650.0,USD,B-CS-CONF,Approved,RCPT-1003,Reimbursed,,INV-88412
+T-1004,E-102,Dr. Kenji Watanabe,Computer Science,2025-09-15,2025-10-28,Conference Registration,ACM Registration Services,Workshop registration - KDD,650.0,USD,B-CS-CONF,Approved,RCPT-1003,Reimbursed,,INV-88412
+T-1005,E-103,Dr. Priya Raman,Computer Science,2025-10-02,2025-10-06,Books & Materials,Amazon,Textbooks for CS 6501 course preparation,186.45,USD,B-CS-BOOK,Approved,RCPT-1005,Reimbursed,,AMZ-114-2231
+T-1006,E-101,Dr. Alicia Moreno,Computer Science,2025-10-20,2025-10-24,Research Equipment,Micro Center,GPU workstation memory upgrade (128GB),1600.0,USD,B-CS-EQP,Approved,RCPT-1006,Reimbursed,,MC-302991
+T-1007,E-104,Dr. Samuel Okafor,Computer Science,2025-10-28,2025-11-03,Meals,Hilton Baltimore Restaurant,Meals during 2-day conference,128.6,USD,B-CS-TRV,Approved,RCPT-1007,Reimbursed,,HB-55102
+T-1008,E-104,Dr. Samuel Okafor,Computer Science,2025-11-04,2025-11-12,Ground Transport,Yellow Cab Co.,Taxi from airport to conference hotel,142.5,USD,B-CS-TRV,Approved,,Reimbursed,,
+T-1009,E-101,Dr. Alicia Moreno,Computer Science,2025-11-18,2025-11-21,Software,MathWorks,MATLAB annual academic license,550.0,USD,B-CS-SW,Approved,RCPT-1009,Reimbursed,,MW-2025-88310
+T-1010,E-105,Dr. Lena Fischer,Computer Science,2025-12-01,2025-12-04,Software,JetBrains,JetBrains IDE licenses for research group,649.0,USD,B-CS-SW,Approved,RCPT-1010,Reimbursed,,JB-0099134
+T-1011,E-103,Dr. Priya Raman,Computer Science,2025-12-09,2025-12-15,Lodging,Marriott Marquis San Diego,"Hotel, 2 nights, NeurIPS 2025",850.0,USD,B-CS-TRV,Approved,RCPT-1011,Reimbursed,2,MAR-7712045
+T-1012,E-101,Dr. Alicia Moreno,Computer Science,2026-01-14,2026-01-20,Conference Registration,AAAI,AAAI 2026 conference registration,900.0,USD,B-CS-CONF,Approved,RCPT-1012,Reimbursed,,AAAI-26-4410
+T-1013,E-102,Dr. Kenji Watanabe,Computer Science,2026-01-20,2026-01-27,Lodging,Hyatt Regency Austin,"Hotel, 3 nights, ICSE program committee meeting",720.0,USD,B-CS-TRV,Approved,RCPT-1013,Reimbursed,3,HY-3390211
+T-1014,E-106,Rahul Mehta,Computer Science,2026-01-25,2026-04-30,Books & Materials,Barnes & Noble,Reference books for reading group,96.3,USD,B-CS-BOOK,Approved,RCPT-1014,Reimbursed,,BN-660134
+T-1015,E-105,Dr. Lena Fischer,Computer Science,2026-02-03,2026-02-09,Research Equipment,Dell Technologies,NVIDIA RTX workstation GPU for lab,3200.0,USD,B-CS-EQP,Pending,RCPT-1015,Pending,,DELL-INV-50212
+T-1016,E-106,Rahul Mehta,Computer Science,2026-02-05,2026-02-11,Professional Development,Coursera,Coursera Plus annual subscription,399.0,USD,B-CS-PD,Approved,RCPT-1016,Reimbursed,,CRS-118823
+T-1017,E-104,Dr. Samuel Okafor,Computer Science,2026-02-10,2026-02-13,Ground Transport,Amtrak,Amtrak Charlottesville to Washington (outbound),86.0,USD,B-CS-TRV,Approved,RCPT-1017,Reimbursed,,AMT-4471-A
+T-1018,E-104,Dr. Samuel Okafor,Computer Science,2026-02-12,2026-02-13,Ground Transport,Amtrak,Amtrak Washington to Charlottesville (return),86.0,USD,B-CS-TRV,Approved,RCPT-1018,Reimbursed,,AMT-4471-B
+T-1019,E-107,Prof. Daniel Kim,Computer Science,2026-02-20,2026-02-24,Conference Registration,ACM Registration Services,SIGCSE 2026 conference registration,495.0,USD,B-CS-CONF,Approved,RCPT-1019,Reimbursed,,INV-90155
+T-1020,E-103,Dr. Priya Raman,Computer Science,2025-06-18,2025-07-25,Airfare,United Airlines,Airfare to ICML 2025,780.0,USD,B-CS-TRV,Approved,RCPT-1020,Reimbursed,,UA-0161187
+T-1021,E-107,Prof. Daniel Kim,Computer Science,2026-03-02,2026-03-04,Meals,Commonwealth Bistro,Faculty candidate recruiting dinner,212.4,USD,B-CS-TRV,Approved,RCPT-1021,Reimbursed,,CB-20260302
+T-1022,E-102,Dr. Kenji Watanabe,Computer Science,2026-03-05,2026-03-09,Books & Materials,Springer Nature,Research monographs (3 volumes),318.4,USD,B-CS-BOOK,Approved,RCPT-1022,Reimbursed,,SPR-7731902
+T-1023,E-106,Rahul Mehta,Computer Science,2026-03-10,2026-03-12,Airfare,Southwest Airlines,Airfare to PyCon US 2026,412.0,USD,B-CS-TRV,Approved,RCPT-1023,Reimbursed,,WN-2255190
+T-1024,E-103,Dr. Priya Raman,Computer Science,2026-03-18,2026-03-23,Ground Transport,Enterprise Rent-A-Car,"Rental car, 2 days, site visit",164.8,USD,B-CS-TRV,Approved,RCPT-1024,Reimbursed,,ENT-44910
+T-1025,E-104,Dr. Samuel Okafor,Computer Science,2026-03-22,2026-03-27,Personal Care,Lumen Spa & Wellness,Spa treatment at conference hotel,180.0,USD,B-CS-TRV,Approved,RCPT-1025,Reimbursed,,LSW-1182
+T-1026,E-105,Dr. Lena Fischer,Computer Science,2026-04-06,2026-04-08,Research Equipment,Dell Technologies,Lab cluster workstation (unit 1),2450.0,USD,B-CS-EQP,Approved,RCPT-1026,Reimbursed,,DELL-INV-51880
+T-1027,E-105,Dr. Lena Fischer,Computer Science,2026-04-09,2026-04-10,Research Equipment,Dell Technologies,Lab cluster workstation (unit 2),2480.0,USD,B-CS-EQP,Approved,RCPT-1027,Reimbursed,,DELL-INV-51907
+T-1028,E-105,Dr. Lena Fischer,Computer Science,2026-04-14,2026-04-16,Research Equipment,Dell Technologies,Lab cluster workstation (unit 3),2400.0,USD,B-CS-EQP,Approved,RCPT-1028,Reimbursed,,DELL-INV-51964
+T-1029,E-103,Rahul Mehta,Computer Science,2026-05-06,2026-05-11,Professional Development,Coursera,Online course: Deep Learning Specialization,245.0,USD,B-CS-PD,Approved,RCPT-1029,Reimbursed,,CRS-120044
+T-1030,E-106,Rahul Mehta,Computer Science,2026-05-19,2026-05-22,Conference Registration,ACM Registration Services,SIGCSE TS 2026 workshop registration,410.0,USD,B-CS-CONF,Approved,RCPT-1030,Reimbursed,,INV-91877
+T-2001,E-201,Dr. Marcus Bell,Engineering,2025-12-02,2025-12-07,Conference Registration,ACM Registration Services,Conference registration,682.85,USD,B-ENG-CONF,Approved,RCPT-2001,Reimbursed,,ACM-16571
+T-2002,E-202,Dr. Sofia Lindqvist,Engineering,2025-07-14,2025-08-01,Software,Tableau,Software license,253.27,USD,B-ENG-SW,Approved,RCPT-2002,Reimbursed,,TAB-26108
+T-2003,E-203,Dr. Tomas Herrera,Engineering,2025-11-22,2025-12-02,Conference Registration,INFORMS,Conference registration,429.88,USD,B-ENG-CONF,Approved,RCPT-2003,Reimbursed,,INF-58431
+T-2004,E-201,Dr. Marcus Bell,Engineering,2025-11-17,2025-12-06,Research Equipment,B&H Photo,Lab equipment and supplies,553.5,USD,B-ENG-EQP,Approved,RCPT-2004,Reimbursed,,B&H-53448
+T-2005,E-202,Dr. Sofia Lindqvist,Engineering,2025-08-03,2025-08-10,Conference Registration,IEEE Conference Services,Conference registration,455.44,USD,B-ENG-CONF,Approved,RCPT-2005,Reimbursed,,IEE-94370
+T-2006,E-203,Dr. Tomas Herrera,Engineering,2026-04-09,2026-04-21,Research Equipment,Micro Center,Lab equipment and supplies,473.58,USD,B-ENG-EQP,Approved,RCPT-2006,Reimbursed,,MIC-66836
+T-2007,E-201,Dr. Marcus Bell,Engineering,2025-07-31,2025-08-24,Conference Registration,Academy of Management,Conference registration,502.71,USD,B-ENG-CONF,Approved,,Reimbursed,,ACA-61959
+T-2008,E-202,Dr. Sofia Lindqvist,Engineering,2026-04-25,2026-05-10,Software,MathWorks,Software license,152.35,USD,B-ENG-SW,Approved,RCPT-2008,Reimbursed,,MAT-53300
+T-2009,E-203,Dr. Tomas Herrera,Engineering,2025-09-26,2025-10-19,Books & Materials,Barnes & Noble,Books and course materials,142.5,USD,B-ENG-BOOK,Approved,RCPT-2009,Reimbursed,,BAR-54687
+T-2010,E-201,Dr. Marcus Bell,Engineering,2025-10-14,2025-10-18,Lodging,Hilton Garden Inn,"Hotel, 3 nights, conference travel",484.0,USD,B-ENG-TRV,Approved,RCPT-2010,Reimbursed,3,HIL-37720
+T-2011,E-202,Dr. Sofia Lindqvist,Engineering,2025-09-30,2025-10-18,Meals,Local Kitchen,Travel meals,112.7,USD,B-ENG-TRV,Approved,RCPT-2011,Reimbursed,,LOC-20810
+T-2012,E-203,Dr. Tomas Herrera,Engineering,2025-08-09,2025-08-23,Software,Tableau,Software license,495.98,USD,B-ENG-SW,Approved,RCPT-2012,Reimbursed,,TAB-22791
+T-2013,E-201,Dr. Marcus Bell,Engineering,2026-03-20,2026-04-06,Research Equipment,Micro Center,Lab equipment and supplies,1086.32,USD,B-ENG-EQP,Approved,RCPT-2013,Reimbursed,,MIC-14511
+T-2014,E-202,Dr. Sofia Lindqvist,Engineering,2026-03-19,2026-04-13,Lodging,Hyatt Place,"Hotel, 3 nights, conference travel",664.59,USD,B-ENG-TRV,Approved,RCPT-2014,Reimbursed,3,HYA-66013
+T-2015,E-203,Dr. Tomas Herrera,Engineering,2026-03-19,2026-04-28,Lodging,Hyatt Place,"Hotel, 3 nights, conference travel",664.59,USD,B-ENG-TRV,Approved,RCPT-2014,Reimbursed,3,HYA-66013
+T-2016,E-201,Dr. Marcus Bell,Engineering,2025-12-07,2025-12-18,Books & Materials,Barnes & Noble,Books and course materials,139.85,USD,B-ENG-BOOK,Approved,RCPT-2016,Reimbursed,,BAR-17125
+T-2017,E-202,Dr. Sofia Lindqvist,Engineering,2026-04-21,2026-05-03,Ground Transport,Amtrak,Ground transport for university travel,74.93,USD,B-ENG-TRV,Approved,RCPT-2017,Reimbursed,,AMT-67240
+T-2018,E-203,Dr. Tomas Herrera,Engineering,2025-10-13,2025-10-27,Software,MathWorks,Software license,410.0,USD,B-ENG-SW,Approved,RCPT-2018,Reimbursed,,MAT-77345
+T-2019,E-201,Dr. Marcus Bell,Engineering,2025-08-10,2025-08-19,Airfare,American Airlines,Economy airfare to conference,719.34,USD,B-ENG-TRV,Approved,RCPT-2019,Reimbursed,,AME-49374
+T-2020,E-202,Dr. Sofia Lindqvist,Engineering,2025-10-24,2025-10-26,Ground Transport,Enterprise Rent-A-Car,Ground transport for university travel,200.95,USD,B-ENG-TRV,Approved,RCPT-2020,Reimbursed,,ENT-54308
+T-2021,E-203,Dr. Tomas Herrera,Engineering,2026-01-20,2026-01-30,Software,Adobe,Software license,234.6,USD,B-ENG-SW,Approved,RCPT-2021,Reimbursed,,ADO-65805
+T-2022,E-201,Dr. Marcus Bell,Engineering,2026-01-13,2026-02-02,Conference Registration,Academy of Management,Conference registration,543.16,USD,B-ENG-CONF,Approved,RCPT-2022,Reimbursed,,ACA-11796
+T-2023,E-202,Dr. Sofia Lindqvist,Engineering,2025-07-24,2025-07-26,Meals,Hotel Restaurant,Travel meals,52.36,USD,B-ENG-TRV,Approved,RCPT-2023,Reimbursed,,HOT-88527
+T-2024,E-203,Dr. Tomas Herrera,Engineering,2026-04-22,2026-05-08,Meals,Local Kitchen,Travel meals,112.07,USD,B-ENG-TRV,Approved,RCPT-2024,Reimbursed,,LOC-85477
+T-2025,E-201,Dr. Marcus Bell,Engineering,2025-11-14,2025-11-16,Lodging,Hilton Garden Inn,"Hotel, 2 nights, conference travel",337.55,USD,B-ENG-TRV,Approved,RCPT-2025,Reimbursed,2,HIL-66326
+T-2026,E-202,Dr. Sofia Lindqvist,Engineering,2026-04-01,2026-04-12,Airfare,United Airlines,Economy airfare to conference,410.57,USD,B-ENG-TRV,Approved,RCPT-2026,Reimbursed,,UNI-91505
+T-2027,E-203,Dr. Tomas Herrera,Engineering,2025-08-07,2025-09-01,Conference Registration,IEEE Conference Services,Conference registration,863.15,USD,B-ENG-CONF,Approved,RCPT-2027,Reimbursed,,IEE-22151
+T-2028,E-201,Dr. Marcus Bell,Engineering,2025-07-21,2025-08-04,Airfare,Delta Air Lines,Economy airfare to conference,681.94,USD,B-ENG-TRV,Approved,RCPT-2028,Reimbursed,,DEL-15522
+T-2029,E-202,Dr. Sofia Lindqvist,Engineering,2025-10-31,2025-11-20,Lodging,Hyatt Place,"Hotel, 2 nights, conference travel",357.95,USD,B-ENG-TRV,Approved,RCPT-2029,Reimbursed,2,HYA-35113
+T-2030,E-203,Dr. Tomas Herrera,Engineering,2026-02-05,2026-02-24,Airfare,Delta Air Lines,Economy airfare to conference,466.73,USD,B-ENG-TRV,Approved,RCPT-2030,Reimbursed,,DEL-74109
+T-3001,E-301,Dr. Grace Adeyemi,Business School,2026-06-16,2026-07-03,Conference Registration,ACM Registration Services,Conference registration,494.79,USD,B-BUS-CONF,Approved,RCPT-3001,Reimbursed,,ACM-81161
+T-3002,E-302,Dr. Ethan Novak,Business School,2025-10-14,2025-11-03,Research Equipment,Fisher Scientific,Lab equipment and supplies,1221.22,USD,B-BUS-EQP,Approved,RCPT-3002,Reimbursed,,FIS-44334
+T-3003,E-301,Dr. Grace Adeyemi,Business School,2026-03-09,2026-03-25,Software,MathWorks,Software license,421.78,USD,B-BUS-SW,Approved,RCPT-3003,Reimbursed,,MAT-93346
+T-3004,E-302,Dr. Ethan Novak,Business School,2026-03-17,2026-03-21,Research Equipment,B&H Photo,Lab equipment and supplies,616.88,USD,B-BUS-EQP,Approved,RCPT-3004,Reimbursed,,B&H-54416
+T-3005,E-301,Dr. Grace Adeyemi,Business School,2026-03-11,2026-03-28,Airfare,American Airlines,Economy airfare to conference,274.33,USD,B-BUS-TRV,Approved,RCPT-3005,Reimbursed,,AME-28133
+T-3006,E-302,Dr. Ethan Novak,Business School,2026-05-16,2026-05-21,Research Equipment,Fisher Scientific,Lab equipment and supplies,416.67,USD,B-BUS-EQP,Approved,RCPT-3006,Reimbursed,,FIS-88565
+T-3007,E-301,Dr. Grace Adeyemi,Business School,2025-10-19,2025-11-04,Meals,Local Kitchen,Travel meals,49.5,USD,B-BUS-TRV,Approved,RCPT-3007,Reimbursed,,LOC-80390
+T-3008,E-302,Dr. Ethan Novak,Business School,2025-07-14,2025-07-27,Books & Materials,Barnes & Noble,Books and course materials,141.47,USD,B-BUS-BOOK,Approved,RCPT-3008,Reimbursed,,BAR-57537
+T-3009,E-301,Dr. Grace Adeyemi,Business School,2026-01-09,2026-01-11,Lodging,Ritz-Carlton New York,"Hotel, 3 nights, AOM annual meeting",1140.0,USD,B-BUS-TRV,Approved,RCPT-3009,Reimbursed,3,INF-44552
+T-3010,E-302,Dr. Ethan Novak,Business School,2026-03-06,2026-03-28,Books & Materials,Amazon,Books and course materials,104.18,USD,B-BUS-BOOK,Approved,RCPT-3010,Reimbursed,,AMA-66097
+T-3011,E-301,Dr. Grace Adeyemi,Business School,2025-12-31,2026-01-21,Ground Transport,Enterprise Rent-A-Car,Ground transport for university travel,98.17,USD,B-BUS-TRV,Approved,RCPT-3011,Reimbursed,,ENT-35308
+T-3012,E-302,Dr. Ethan Novak,Business School,2026-05-07,2026-05-24,Software,Tableau,Software license,371.42,USD,B-BUS-SW,Approved,RCPT-3012,Reimbursed,,TAB-77896
+T-3013,E-301,Dr. Grace Adeyemi,Business School,2025-07-03,2025-07-16,Ground Transport,Uber,Ground transport for university travel,65.97,USD,B-BUS-TRV,Approved,RCPT-3013,Reimbursed,,UBE-28469
+T-3014,E-302,Dr. Ethan Novak,Business School,2025-12-05,2025-12-29,Lodging,Hilton Garden Inn,"Hotel, 2 nights, conference travel",381.07,USD,B-BUS-TRV,Approved,RCPT-3014,Reimbursed,2,HIL-62899
+T-3015,E-301,Dr. Grace Adeyemi,Business School,2025-11-27,2025-12-14,Conference Registration,IEEE Conference Services,Conference registration,405.17,USD,B-BUS-CONF,Approved,RCPT-3015,Reimbursed,,IEE-34572
+T-3016,E-302,Dr. Ethan Novak,Business School,2025-10-18,2025-11-01,Airfare,American Airlines,Economy airfare to conference,640.44,USD,B-BUS-TRV,Approved,RCPT-3016,Reimbursed,,AME-17757
+T-3017,E-301,Dr. Grace Adeyemi,Business School,2025-08-08,2025-08-23,Research Equipment,B&H Photo,Lab equipment and supplies,292.08,USD,B-BUS-EQP,Approved,RCPT-3017,Reimbursed,,B&H-52300
+T-3018,E-302,Dr. Ethan Novak,Business School,2026-03-12,2026-03-23,Professional Development,LinkedIn Learning,Online professional course,281.35,USD,B-BUS-PD,Approved,RCPT-3018,Reimbursed,,LIN-95874
+T-4001,E-401,Dr. Mei Chen,Research and Academic Affairs,2026-03-15,2026-04-06,Software,Tableau,Software license,333.73,USD,B-RAA-SW,Approved,RCPT-4001,Reimbursed,,TAB-91275
+T-4002,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2026-05-17,2026-06-04,Lodging,Hilton Garden Inn,"Hotel, 3 nights, conference travel",619.95,USD,B-RAA-TRV,Approved,RCPT-4002,Reimbursed,3,HIL-68044
+T-4003,E-401,Dr. Mei Chen,Research and Academic Affairs,2026-01-05,2026-01-24,Conference Registration,INFORMS,Conference registration,363.77,USD,B-RAA-CONF,Approved,RCPT-4003,Reimbursed,,INF-47670
+T-4004,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2025-11-05,2025-11-10,Software,Adobe,Software license,120.01,USD,B-RAA-SW,Approved,RCPT-4004,Reimbursed,,ADO-81913
+T-4005,E-401,Dr. Mei Chen,Research and Academic Affairs,2026-07-08,2026-07-15,Lodging,Hilton Garden Inn,"Hotel, 1 night, conference travel",156.21,USD,B-RAA-TRV,Approved,RCPT-4005,Reimbursed,1,HIL-56304
+T-4006,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2026-04-07,2026-05-01,Airfare,American Airlines,Economy airfare to conference,315.15,USD,B-RAA-TRV,Approved,RCPT-4006,Reimbursed,,AME-69332
+T-4007,E-401,Dr. Mei Chen,Research and Academic Affairs,2025-11-21,2025-11-27,Books & Materials,Amazon,Books and course materials,109.69,USD,B-RAA-BOOK,Approved,RCPT-4007,Reimbursed,,AMA-25378
+T-4008,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2025-12-13,2025-12-22,Software,Tableau,Software license,362.11,USD,B-RAA-SW,Approved,RCPT-4008,Reimbursed,,TAB-90158
+T-4009,E-401,Dr. Mei Chen,Research and Academic Affairs,2026-06-15,2026-06-21,Conference Registration,IEEE Conference Services,Conference registration,464.0,USD,B-RAA-CONF,Approved,RCPT-4009,Reimbursed,,IEE-28732
+T-4010,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2025-08-06,2025-08-20,Lodging,Marriott Courtyard,"Hotel, 2 nights, conference travel",441.82,USD,B-RAA-TRV,Approved,RCPT-4010,Reimbursed,2,MAR-99272
+T-4011,E-401,Dr. Mei Chen,Research and Academic Affairs,2025-09-13,2025-09-18,Airfare,American Airlines,Economy airfare to conference,608.67,USD,B-RAA-TRV,Approved,RCPT-4011,Reimbursed,,AME-97280
+T-4012,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2026-01-28,2026-02-17,Conference Registration,IEEE Conference Services,Conference registration,839.8,USD,B-RAA-CONF,Approved,RCPT-4012,Reimbursed,,IEE-88317
+T-4013,E-401,Dr. Mei Chen,Research and Academic Affairs,2026-03-01,2026-03-21,Conference Registration,IEEE Conference Services,Conference registration,579.46,USD,B-RAA-CONF,Approved,RCPT-4013,Reimbursed,,IEE-88852
+T-4014,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2025-07-08,2025-07-31,Airfare,Southwest Airlines,Economy airfare to conference,325.48,USD,B-RAA-TRV,Approved,RCPT-4014,Reimbursed,,SOU-15004
+T-4015,E-401,Dr. Mei Chen,Research and Academic Affairs,2025-07-30,2025-08-14,Lodging,Hyatt Place,"Hotel, 3 nights, conference travel",583.8,USD,B-RAA-TRV,Approved,RCPT-4015,Reimbursed,3,HYA-85248
+T-4016,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2026-03-07,2026-03-28,Research Equipment,Micro Center,Lab equipment and supplies,674.87,USD,B-RAA-EQP,Approved,RCPT-4016,Reimbursed,,MIC-64956
+T-4017,E-401,Dr. Mei Chen,Research and Academic Affairs,2025-08-10,2025-08-18,Software,MathWorks,Software license,338.17,USD,B-RAA-SW,Approved,RCPT-4017,Reimbursed,,MAT-94373
+T-4018,E-402,Dr. Jonah Whitfield,Research and Academic Affairs,2025-11-03,2025-11-19,Ground Transport,Uber,Ground transport for university travel,47.98,USD,B-RAA-TRV,Approved,RCPT-4018,Reimbursed,,UBE-95860
+T-5001,E-501,Carla Jimenez,Administration,2025-09-27,2025-10-07,Professional Development,edX,Online professional course,129.57,USD,B-ADM-PD,Approved,RCPT-5001,Reimbursed,,EDX-54722
+T-5002,E-501,Carla Jimenez,Administration,2025-08-31,2025-09-15,Conference Registration,IEEE Conference Services,Conference registration,421.14,USD,B-ADM-CONF,Approved,RCPT-5002,Reimbursed,,IEE-91767
+T-5003,E-501,Carla Jimenez,Administration,2026-04-25,2026-05-14,Meals,Local Kitchen,Travel meals,60.75,USD,B-ADM-TRV,Pending,RCPT-5003,Reimbursed,,LOC-77268
+T-5004,E-501,Carla Jimenez,Administration,2025-12-26,2026-01-02,Software,Adobe,Software license,135.23,USD,B-ADM-SW,Approved,RCPT-5004,Reimbursed,,ADO-79284
+T-5005,E-501,Carla Jimenez,Administration,2025-10-21,2025-10-28,Books & Materials,Amazon,Books and course materials,160.83,USD,B-ADM-BOOK,Approved,RCPT-5005,Reimbursed,,AMA-10256
+T-5006,E-501,Carla Jimenez,Administration,2026-05-09,2026-05-21,Ground Transport,Amtrak,Ground transport for university travel,71.32,USD,B-ADM-TRV,Approved,RCPT-5006,Reimbursed,,AMT-52303
+T-5007,E-501,Carla Jimenez,Administration,2025-10-18,2025-10-27,Books & Materials,Barnes & Noble,Books and course materials,39.54,USD,B-ADM-BOOK,Approved,RCPT-5007,Reimbursed,,BAR-86733
+T-5008,E-501,Carla Jimenez,Administration,2026-05-25,2026-06-18,Conference Registration,Academy of Management,Conference registration,503.78,USD,B-ADM-CONF,Approved,RCPT-5008,Reimbursed,,ACA-41154
+T-5009,E-501,Carla Jimenez,Administration,2026-01-10,2026-01-31,Conference Registration,IEEE Conference Services,Conference registration,652.73,USD,B-ADM-CONF,Approved,RCPT-5009,Reimbursed,,IEE-68932
+T-5010,E-501,Carla Jimenez,Administration,2026-03-26,2026-04-01,Software,Adobe,Software license,262.8,USD,B-ADM-SW,Approved,RCPT-5010,Reimbursed,,ADO-73796
+T-5011,E-501,Carla Jimenez,Administration,2025-08-25,2025-09-11,Conference Registration,INFORMS,Conference registration,324.82,USD,B-ADM-CONF,Approved,RCPT-5011,Reimbursed,,INF-22416
+T-5012,E-501,Carla Jimenez,Administration,2025-11-14,2025-12-04,Books & Materials,Barnes & Noble,Books and course materials,116.99,USD,B-ADM-BOOK,Approved,RCPT-5012,Reimbursed,,BAR-41179
+T-5013,E-501,Carla Jimenez,Administration,2025-10-23,2025-10-26,Books & Materials,Barnes & Noble,Books and course materials,139.9,USD,B-ADM-BOOK,Approved,RCPT-5013,Reimbursed,,BAR-58364
+T-5014,E-501,Carla Jimenez,Administration,2026-02-26,2026-03-21,Books & Materials,Amazon,Books and course materials,156.22,USD,B-ADM-BOOK,Approved,RCPT-5014,Reimbursed,,AMA-80246
+T-5015,E-501,Carla Jimenez,Administration,2026-03-11,2026-04-02,Books & Materials,Barnes & Noble,Books and course materials,142.33,USD,B-ADM-BOOK,Approved,RCPT-5015,Reimbursed,,BAR-39522
+T-5016,E-501,Carla Jimenez,Administration,2026-03-25,2026-04-10,Conference Registration,IEEE Conference Services,Conference registration,812.38,USD,B-ADM-CONF,Approved,RCPT-5016,Reimbursed,,IEE-39063
+T-5017,E-501,Carla Jimenez,Administration,2026-02-26,2026-03-01,Meals,Hotel Restaurant,Travel meals,101.91,USD,B-ADM-TRV,Approved,RCPT-5017,Reimbursed,,HOT-81651
+T-5018,E-501,Carla Jimenez,Administration,2025-07-09,2025-07-22,Meals,Hotel Restaurant,Travel meals,67.66,USD,B-ADM-TRV,Approved,RCPT-5018,Reimbursed,,HOT-13896
