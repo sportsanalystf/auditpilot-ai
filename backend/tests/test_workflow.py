@@ -197,3 +197,36 @@ def test_truncated_tool_call_is_not_executed(fresh_db, monkeypatch):
     assert not any(e["event_type"] == "tool_call" and e["title"].startswith("Recording") for e in ev) and n == 0
     results = [b for m in c.calls[1]["messages"] if m["role"] == "user" and isinstance(m["content"], list) for b in m["content"]]
     assert any(b.get("is_error") and "output-token limit" in b.get("content", "") for b in results)
+
+
+# Excel workpaper: lead schedule, tickmark testing grid, document requests, through the export API
+def test_excel_workpaper_export(conn, scope):
+    from openpyxl import load_workbook
+    for t in ("duplicate_detection", "missing_documentation", "approval_verification", "budget_compliance"):
+        audit_tests.run_audit_test(conn, scope, t)
+    conn.commit()
+    _finding(conn, scope, transaction_ids=["T-1008"], exception_type="missing_receipt", classification="insufficient_evidence",
+             title="No receipt for T-1008", missing_information="Itemized taxi receipt", evidence_refs=["TXN:T-1008"])
+    _finding(conn, scope, classification="no_exception", title="Amtrak legs are two trips")   # T-1017/T-1018 cleared
+    workpaper.build_workpaper(conn, scope, None, None, actor="Jordan Ellis")
+    conn.commit()
+    client = TestClient(__import__("app.main", fromlist=["app"]).app)
+    r = client.get(f"/api/audits/{scope.engagement_id}/workpaper/export?format=xlsx", headers=H)
+    assert r.status_code == 200 and r.headers["content-type"].startswith("application/vnd.openxmlformats-officedocument.spreadsheetml")
+    path = config.EXPORT_DIR / "check.xlsx"
+    path.write_bytes(r.content)
+    wb = load_workbook(path)
+    assert wb.sheetnames == ["Cover", "Lead", "Testing", "Findings", "Doc requests", "Workpaper", "Review notes", "Sources"]
+    ws = wb["Testing"]
+    head = [c.value for c in ws[5]]
+    rows = {row[0]: dict(zip(head, row)) for row in ws.iter_rows(min_row=6, values_only=True) if row[0] and str(row[0]).startswith("T-")}
+    assert len(rows) == 30
+    assert rows["T-1008"]["Receipt on file"] == "⚠"          # missing receipt
+    assert rows["T-1003"]["Not a duplicate"] == "✗"          # exact duplicate invoice
+    assert rows["T-1017"]["Not a duplicate"] == "C"          # flagged, then cleared by a no-exception finding
+    assert rows["T-1015"]["Approved"] == "✗"                 # no approval on file
+    assert rows["T-1005"]["Within policy cap"] == "n/t"      # that test was not run
+    lead = wb["Lead"]
+    assert any(isinstance(c.value, str) and c.value.startswith("=SUM(") for row in lead.iter_rows() for c in row)
+    docs = [row for row in wb["Doc requests"].iter_rows(min_row=6, values_only=True) if row[0]]
+    assert any(d[1] == "T-1008" and "taxi receipt" in d[2] and d[5] == "Open" for d in docs)

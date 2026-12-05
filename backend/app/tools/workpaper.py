@@ -43,6 +43,12 @@ FINDING_STATUS_TEXT = {
 FACTUAL_SECTIONS = {"E", "G", "J", "I", "F"}  # statements here must cite evidence; narrative sections need auditor review instead
 
 
+
+def _plural(noun: str, n: int) -> str:
+    if n == 1:
+        return noun
+    return noun[:-1] + "ies" if noun.endswith("y") and noun[-2:-1] not in "aeiou" else noun + "s"
+
 def _stmt(conn, sec: str, n: int, text: str, refs: list | None, origin: str, needs_review: bool = False, conflict: bool = False) -> dict:
     v = validate_refs(conn, refs or []) if refs else {"status": "supported" if origin == "system" else "unsupported", "refs": []}
     status = v["status"]
@@ -127,7 +133,7 @@ def build_workpaper(conn, scope: Scope, draft: dict | None, source_run_id: str |
                                 "ON ed.evidence_id = e.evidence_id WHERE ed.engagement_id = ? AND ed.included = 1", (scope.engagement_id,)))
     counts = Counter(d["document_type"] for d in docs)
     add("evidence_reviewed", [
-        _stmt(conn, "H", 1, "Evidence in scope: " + ", ".join(f"{v} {k.replace('_', ' ')}{'s' if v > 1 else ''}" for k, v in sorted(counts.items())) + ".", None, "system"),
+        _stmt(conn, "H", 1, "Evidence in scope: " + ", ".join(f"{v} {_plural(k.replace('_', ' '), v)}" for k, v in sorted(counts.items())) + ".", None, "system"),
     ], table={"columns": ["Evidence ID", "Type", "File"], "rows": [[d["evidence_id"], d["document_type"], d["file_name"]] for d in docs
                                                                    if d["document_type"] in ("ledger", "budget", "approval_log", "policy", "approval_memo")]})
     rows = []

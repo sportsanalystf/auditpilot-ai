@@ -17,7 +17,7 @@
 
 ## What it does
 
-AuditPilot takes an internal-audit engagement from scope to a signed workpaper in one flow:
+AuditPilot takes an internal-audit engagement from scope to a signed workpaper in one flow. The prototype's scenario is one most people know: a **university travel and expense audit** (30 faculty reimbursement claims, five policies, budgets, approvals and receipts).
 
 | # | Step | Who | How |
 |---|---|---|---|
@@ -28,7 +28,19 @@ AuditPilot takes an internal-audit engagement from scope to a signed workpaper i
 | 5 | **Ask** | Claude, then the auditor | When evidence is missing or policies conflict, the agent pauses (`request_human_input`) and resumes with the answer. |
 | 6 | **Record findings** | Claude + backend | Every citation is resolved against real records. Invented or mismatched citations are flagged. |
 | 7 | **Review** | Auditor | Accept, edit, reject or ask for more evidence. A rejection triggers an agent reassessment, but the agent can't overrule the auditor. |
-| 8 | **Draft and approve** | Claude, the auditor, then the manager | A 13-section workpaper (A–M) with per-statement support status. The auditor signs, the manager approves, and the workpaper locks. Export to PDF or Word. |
+| 8 | **Draft and approve** | Claude, the auditor, then the manager | A 13-section workpaper (A–M) with per-statement support status. The auditor signs, the manager approves, and the workpaper locks. Export to Excel (lead schedule, tickmark testing grid, document requests, review notes), Word or PDF. |
+
+## Responding to the P3 pitch feedback
+
+| Feedback | What we did | Where to see it |
+|---|---|---|
+| "High-risk… it can hallucinate. I would expect to see a well thought out prototype." | A working app, not a mockup. Every citation is resolved against a real record, and an unverified citation or unsupported AI statement blocks sign-off. Arithmetic is done in code. Three live runs: 14/14 planted issues, 0 false positives, 294/294 citations verified | [Results](#results-on-the-test-dataset), [evaluation_results.md](docs/evaluation_results.md), [responsible_ai.md](docs/responsible_ai.md) |
+| "Look into similar products as some form of this idea might already exist." | It does: Deloitte (Omnia), EY (Canvas), KPMG (Clara intelligence), Caseware (Verity), Fieldguide and Optro all shipped audit agents in 2026. We repositioned around what we can demonstrate and the customers those platforms don't serve | [market_landscape.md](docs/market_landscape.md) |
+| "Show how this works in a certain scenario that people might be familiar with… a specific domain." | A university travel and expense audit, end to end, in the demo video | [workflow_fit.md](docs/workflow_fit.md), [demo video](docs/media/AuditPilot_AI_demo.mp4) |
+| "Give an example of what a work paper looks like, then show how certain sections can be generated." | A hand-prepared workpaper example next to AuditPilot's, part by part, with which parts are computed, AI-drafted or human. The Excel export follows the conventional layout | [workpaper_anatomy.md](docs/workpaper_anatomy.md), Excel export |
+| "Data availability… it would require high quality data." | No training or fine-tuning: the agent uses the engagement records an auditor already collects. Data problems become findings or questions, never silent assumptions. A real-data pilot is the next step | [workflow_fit.md § data availability](docs/workflow_fit.md#the-data-availability-concern) |
+| "What industries or domains would lend itself well for this? … PwC, Accenture, Deloitte as potential customers." | The Big 4 build their own platforms, so they are benchmarks rather than buyers. Our beachhead: higher-ed internal audit and grant compliance, then mid-size audit firms and SOX testing | [market_landscape.md § where a smaller product can win](docs/market_landscape.md#where-a-smaller-product-can-win) |
+| "Show how someone would use this in that specific workflow… what the agent does and what the human reviews and edits." | Each audit phase mapped to agent / human / output. The agent stops for plan approval, policy conflicts and missing evidence; the auditor accepts, edits or rejects findings, resolves statements and signs; the manager approves | [workflow_fit.md](docs/workflow_fit.md), [What it does](#what-it-does) |
 
 ## Results on the test dataset
 
@@ -52,7 +64,7 @@ These numbers come from one synthetic dataset with planted issues. They show the
 |---|---|
 | <img src="docs/images/findings-reassessment.png" alt="Findings with agent reassessment"><br>**Findings & review.** The auditor rejected a finding, and the agent reassessed it honestly. | <img src="docs/images/workpaper-review.png" alt="Workpaper two-column review"><br>**Workpaper review.** Draft on the left, verified evidence on the right. |
 | <img src="docs/images/evidence-viewer.png" alt="Evidence viewer with highlighted policy passage"><br>**Citation viewer.** The cited passage is highlighted on the source PDF. | <img src="docs/images/signoff.png" alt="Two-step sign-off"><br>**Two-step sign-off.** The preparer signs, the manager approves, and the workpaper locks. |
-| <img src="docs/images/dashboard.png" alt="Dashboard"><br>**Dashboard.** Figures are recalculated in code. | |
+| <img src="docs/images/dashboard.png" alt="Dashboard"><br>**Dashboard.** Figures are recalculated in code. | <img src="docs/images/excel-testing-grid.png" alt="Excel testing grid with tickmarks"><br>**Excel workpaper.** Testing grid with tickmarks, lead schedule with formulas, document requests and review notes. |
 
 All 14 screens: login (demo roles) · dashboard · engagements · new engagement · audit workspace · agent activity · findings · workpaper · sign-off & report · evidence repository · transactions & reconciliation · audit tests · policy library (documents, rules, RAG search) · analytics & ROI · API usage.
 
@@ -104,7 +116,7 @@ npm run build    # rebuilds frontend/dist, which the backend serves
 
 ```bash
 cd backend && source .venv/bin/activate
-pytest -q                            # 27 tests: tools, retrieval, validation, review, sign-off, agent loop
+pytest -q                            # 28 tests: tools, retrieval, validation, review, sign-off, agent loop
 python scripts/evaluate.py           # deterministic layer vs. ground truth (no key needed)
 python scripts/evaluate.py --live    # real Claude agent on ENG-001, scored (~$0.40)
 ```
@@ -120,7 +132,7 @@ The [demo video](docs/media/AuditPilot_AI_demo.mp4) follows this script; [docs/d
 3. **Policy conflict:** two policies cap lodging at $225 and $250 a night. Choose POL-TRV v2.1 ($250).
 4. **Findings:** open a citation to see the highlighted source. Reject the late-submission finding (T-1014) with a reason. The agent reassesses, says what it can and can't verify, and the rejection stands.
 5. **Workpaper:** the agent redrafts it. Resolve flagged statements with a note and accept all sections.
-6. **Sign-off:** sign as Auditor, switch to **Audit Manager**, then approve and lock. Export the PDF report.
+6. **Sign-off:** sign as Auditor, switch to **Audit Manager**, then approve and lock. Export the PDF report and the Excel workpaper.
 
 ---
 
@@ -134,10 +146,10 @@ React + TS + Vite + Tailwind + Recharts ──/api──▶ FastAPI (single proc
                                                    ├─ Evidence validation: every citation resolved to a real record
                                                    ├─ RAG: TF-IDF → LSA → FAISS + keyword hybrid, effective dates, rule conflicts
                                                    ├─ SQLite: engagements, evidence, findings, runs, events, audit log
-                                                   └─ Export: DOCX (python-docx), PDF + highlighted page renders (PyMuPDF)
+                                                   └─ Export: XLSX workpaper (openpyxl), DOCX (python-docx), PDF + highlighted page renders (PyMuPDF)
 ```
 
-**Docs:** [architecture](docs/architecture.md) · [agent workflow](docs/agent_workflow.md) · [tools & API](docs/tool_documentation.md) · [data dictionary & planted issues](docs/data_dictionary.md) · [evaluation](docs/evaluation.md) · [responsible AI](docs/responsible_ai.md) · [demo guide](docs/demo_guide.md)
+**Docs:** [workflow fit](docs/workflow_fit.md) · [workpaper anatomy](docs/workpaper_anatomy.md) · [market landscape](docs/market_landscape.md) · [architecture](docs/architecture.md) · [agent workflow](docs/agent_workflow.md) · [tools & API](docs/tool_documentation.md) · [data dictionary & planted issues](docs/data_dictionary.md) · [evaluation](docs/evaluation.md) · [responsible AI](docs/responsible_ai.md) · [demo guide](docs/demo_guide.md)
 
 ```
 backend/

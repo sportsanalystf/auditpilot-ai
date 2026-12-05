@@ -80,7 +80,7 @@ You can resolve any reference with `GET /api/refs/resolve?ref=…`. The citation
 | `GET /api/audits/{eid}/workpaper`, `POST …/workpaper/generate` | workpaper + quality checks; generate (agent or deterministic) |
 | `PATCH /api/workpapers/{wp}/statements/{sid}`, `POST …/resolve`, `POST …/sections/{key}/accept` | review actions |
 | `POST /api/workpapers/{wp}/sign`, `POST …/manager`, `POST …/revision` | sign-off workflow |
-| `GET /api/audits/{eid}/workpaper/export?format=docx|pdf&kind=workpaper|report` | exports |
+| `GET /api/audits/{eid}/workpaper/export?format=xlsx|docx|pdf&kind=workpaper|report` | exports (`xlsx`: Cover, Lead, Testing, Findings, Doc requests, Workpaper, Review notes, Sources) |
 | `GET /api/dashboard`, `/api/analytics`, `/api/usage`, `/api/roi` | metrics |
 
 Interactive API docs are at `http://127.0.0.1:8000/docs` while the server runs.

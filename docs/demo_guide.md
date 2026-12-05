@@ -39,7 +39,7 @@ Then open the late-submission finding for T-1014, click **Reject** and write *"T
 - Show a red "Unsupported" AI statement (if any) and the Quality checks list, then **Edit** it or **Resolve with note**.
 - Click **Accept section** on a few sections. Mention that sign-off is blocked until every section is accepted.
 
-**5:45 Sign-off (45 s).** On **Sign-off & report**, show the checklist. Once it is clear, choose the conclusion, tick the attestation and click **Sign as preparer**. Switch user (top right) to **Audit Manager (Priya Natarajan)**, click **Approve & lock**, then export the **Report PDF**.
+**5:45 Sign-off (45 s).** On **Sign-off & report**, show the checklist. Once it is clear, choose the conclusion, tick the attestation and click **Sign as preparer**. Switch user (top right) to **Audit Manager (Priya Natarajan)**, click **Approve & lock**, then export the **Report PDF** and the **Excel** workpaper. Open the Excel file's *Testing* tab: the tickmark grid is what an audit team would recognize from its own files.
 > "Approval locks it. Any change now needs a new revision, and the history is kept."
 
 **6:30 Close (30 s).** Open **Analytics & ROI**. The savings are modeled from editable assumptions and labeled as such. **API usage** shows the measured cost of the run you just watched.
@@ -48,6 +48,9 @@ Then open the late-submission finding for T-1014, click **Reject** and write *"T
 ---
 
 ## Talking points for questions
+
+- **Doesn't this already exist?** Yes, at the Big 4 (Deloitte Omnia, EY Canvas, KPMG Clara intelligence) and in audit software (Caseware Verity). They validate the category and are benchmarks, not customers. We target university internal audit and grant compliance, then mid-size firms. See docs/market_landscape.md.
+- **What about data quality?** No training data is needed; the agent works on the engagement's own records. Bad data becomes a finding or a question to the auditor. See docs/workflow_fit.md.
 
 - **Is it just a script?** No. The loop gives Claude the tools and the objective, and Claude decides the order and the arguments. Show two runs with different tool sequences in Agent activity, or show the reassessment run choosing different tools.
 - **Hallucinations?** Every citation is resolved by the backend. A made-up reference shows red, and an unsupported AI statement blocks sign-off. Numbers come from code.

@@ -755,15 +755,21 @@ def revision(wp: str, body: RevisionIn, u: User = Depends(user)):
 
 
 @router.get("/audits/{eid}/workpaper/export")
-def export_wp(eid: str, format: str = Query("docx", pattern="^(docx|pdf)$"), kind: str = Query("workpaper", pattern="^(workpaper|report)$"),
+def export_wp(eid: str, format: str = Query("docx", pattern="^(docx|pdf|xlsx)$"), kind: str = Query("workpaper", pattern="^(workpaper|report)$"),
               version: int | None = None, u: User = Depends(user)):
     with db.session() as conn:
         w = db.row(conn.execute("SELECT * FROM workpapers WHERE engagement_id = ? AND version = ?", (eid, version)).fetchone()) if version else _latest_wp(conn, eid)
         if not w:
             raise HTTPException(404, "No workpaper has been generated yet.")
-        path = export.to_docx(conn, w["workpaper_id"], kind) if format == "docx" else export.to_pdf(conn, w["workpaper_id"], kind)
+        if format == "xlsx":
+            path = export.to_xlsx(conn, w["workpaper_id"])
+        elif format == "docx":
+            path = export.to_docx(conn, w["workpaper_id"], kind)
+        else:
+            path = export.to_pdf(conn, w["workpaper_id"], kind)
         db.log_action(conn, u.name, u.role, f"exported_{kind}_{format}", eid, "workpaper", w["workpaper_id"])
-    media = "application/vnd.openxmlformats-officedocument.wordprocessingml.document" if format == "docx" else "application/pdf"
+    media = {"docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "pdf": "application/pdf",
+             "xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}[format]
     return FileResponse(path, media_type=media, filename=path.name)
 
 

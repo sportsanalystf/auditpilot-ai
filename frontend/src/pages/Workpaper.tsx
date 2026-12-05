@@ -113,6 +113,7 @@ export default function Workpaper() {
           {!locked && isAuditor && <Button icon={RefreshCw} loading={busy === "agent"} disabled={running || !health?.api_key_configured} onClick={() => generate("agent")}>Redraft</Button>}
           <Button icon={Download} onClick={() => api.download(`/audits/${eid}/workpaper/export?format=docx${version ? `&version=${version}` : ""}`, `${w.workpaper_id}.docx`).catch((e) => toast("red", e.message))}>DOCX</Button>
           <Button icon={Download} onClick={() => api.download(`/audits/${eid}/workpaper/export?format=pdf${version ? `&version=${version}` : ""}`, `${w.workpaper_id}.pdf`).catch((e) => toast("red", e.message))}>PDF</Button>
+          <Button icon={Download} title="Excel workpaper: lead schedule, tickmark testing grid, document requests, review notes" onClick={() => api.download(`/audits/${eid}/workpaper/export?format=xlsx${version ? `&version=${version}` : ""}`, `${w.workpaper_id}_workpaper.xlsx`).catch((e) => toast("red", e.message))}>Excel</Button>
           <Link to={`/e/${eid}/signoff`}><Button variant="primary" icon={ShieldCheck}>Sign-off</Button></Link>
         </>} />
 

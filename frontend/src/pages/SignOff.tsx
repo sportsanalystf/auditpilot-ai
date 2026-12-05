@@ -34,7 +34,7 @@ export default function SignOff() {
   const conclusionSel = concl || w.content.proposed_conclusion || "";
 
   const act = async (k: string, fn: () => Promise<any>, ok: string) => { setBusy(k); try { await fn(); toast("green", ok); reload(); } catch (e: any) { toast("red", e.message); } finally { setBusy(""); } };
-  const dl = (fmt: "docx" | "pdf", kind: "workpaper" | "report") => api.download(`/audits/${eid}/workpaper/export?format=${fmt}&kind=${kind}`, `${w.workpaper_id}_${kind}.${fmt}`).catch((e) => toast("red", e.message));
+  const dl = (fmt: "docx" | "pdf" | "xlsx", kind: "workpaper" | "report") => api.download(`/audits/${eid}/workpaper/export?format=${fmt}&kind=${kind}`, fmt === "xlsx" ? `${w.workpaper_id}_workpaper.xlsx` : `${w.workpaper_id}_${kind}.${fmt}`).catch((e) => toast("red", e.message));
 
   const stage = w.status === "approved" ? 2 : w.status === "preparer_signed" ? 1 : 0;
   return (
@@ -131,6 +131,7 @@ export default function SignOff() {
             <div className="grid grid-cols-2 gap-2">
               <Button icon={Download} onClick={() => dl("docx", "workpaper")}>DOCX</Button>
               <Button icon={Download} onClick={() => dl("pdf", "workpaper")}>PDF</Button>
+              <Button icon={Download} title="Lead schedule, tickmark testing grid, document requests and review notes" onClick={() => dl("xlsx", "workpaper")}>Excel</Button>
             </div>
             <p className="text-xs text-ink-3 mt-2">Exports include AI labels, evidence references, sign-offs and revision history.</p>
           </Card>

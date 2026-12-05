@@ -59,9 +59,9 @@ See [evaluation_results.md](evaluation_results.md) for the full three-run table.
 
 ## Automated tests
 
-`pytest -q` runs 27 tests:
+`pytest -q` runs 28 tests:
 
 - **Tools:** policy retrieval and conflict detection, effective-date filtering, transaction filters and scope enforcement, and every seeded scenario (duplicate, missing receipt, threshold, conflict, approvals, period, budget, mismatch, category, split, identifier, reallocation). Also: no false positive on a normal transaction, sampling records its limitation, and unknown tests are rejected.
 - **Evidence:** valid references resolve with page and excerpt; invented references and excerpt mismatches are flagged; missing evidence is reported, not fabricated; the prompt-injection receipt is flagged.
-- **Workflow:** a human rejection is persisted with its history and cannot be overridden by the agent; rejection requires feedback; sign-off is blocked until issues are resolved, and approval locks the workpaper; upload validation (type, empty file, duplicate hash, invalid dates); ROI arithmetic.
+- **Workflow:** a human rejection is persisted with its history and cannot be overridden by the agent; rejection requires feedback; sign-off is blocked until issues are resolved, and approval locks the workpaper; upload validation (type, empty file, duplicate hash, invalid dates); ROI arithmetic; the Excel export (sheet layout, tickmarks for a missing receipt, a duplicate, a cleared pair and an untested attribute, lead-schedule formulas, and the document request list).
 - **Agent loop** (scripted test double, offline): a failing tool returns an error to the model and the run recovers; an API error stops the run safely; pause and resume for plan approval and missing evidence; the iteration limit is enforced; a tool call cut off at the output limit is refused, not executed.
