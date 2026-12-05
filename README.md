@@ -9,6 +9,8 @@
 
 ▶ **[Watch the 4½-minute end-to-end demo](docs/media/AuditPilot_AI_demo.mp4)**: a live, unedited Claude run with captions. Waits are sped up and marked.
 
+📊 **[Pitch deck (PDF)](docs/pitch/AuditPilot_AI_pitch_deck.pdf)** · 📁 **[Sample outputs](docs/samples/)**: the Excel workpaper, Word workpaper and PDF report from the demo session.
+
 <p align="center"><img src="docs/images/agent-activity.png" alt="Agent activity: live trace of Claude's reasoning, tool calls and auditor interventions" width="900"></p>
 
 > Course project for **DS 5320 AI Products & Services** (University of Virginia), P4 "Agentic AI for the Workplace". All data is fictional.
@@ -162,7 +164,7 @@ backend/
   scripts/         generate_data.py (recreates the dataset), evaluate.py
   tests/
 frontend/src/      pages/ (14 screens), components/, lib/
-docs/              documentation, images/, media/ (demo video)
+docs/              documentation, images/, media/ (demo video), pitch/ (deck PDF), samples/ (exported workpaper)
 .github/workflows/ CI
 ```
 
